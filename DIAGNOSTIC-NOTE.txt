@@ -1,0 +1,6 @@
+AMINE PS4 project diagnostic note
+
+GoldHEN payload references were updated from 2.4b19.2 to 2.4b19.3 and matching cache manifests were updated.
+This does NOT add a new exploit for firmware versions not already supported by the project.
+The visible host folders in the source include 5.05, 6.72, and 9.00 variants; check the console firmware and select only a compatible host.
+The message “Mémoire système insuffisante” during activation indicates the exploit/activation stage failed; replacing a payload alone cannot guarantee a fix.
