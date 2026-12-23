@@ -16,10 +16,7 @@ function onScriptError() {
     msgs.innerHTML = "Content not Found! - Clear Browser Data and Re-Install Cache ...";
 }
 
-if (isPS4 && fwNum === 9.00) {
-    // Route PS4 9.00 to its dedicated, known 9.00 exploit host.
-    window.location.replace("../900goldhen/index.html");
-} else if (!isPS4) {
+if (!isPS4) {
     document.addEventListener("DOMContentLoaded", () => {
         msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
     });
